@@ -1,0 +1,747 @@
+{
+  "name": "Luxury Car UI Design System",
+  "version": "2.0.0",
+  "description": "Comprehensive design system specification for the Luxury Car marketplace application. This document serves as the authoritative guide for all styling, components, and design patterns used throughout the application.",
+  "purpose": "This design system ensures consistency across all features and provides clear guidelines for AI agents and developers when building new components or features.",
+  
+  "designTokens": {
+    "colors": {
+      "brand": {
+        "primaryBlue": {
+          "value": "#0A3AFF",
+          "tailwindClass": "primary-blue",
+          "usage": "Primary brand color for buttons, links, and key UI elements"
+        },
+        "primaryBlueDark": {
+          "value": "#082FC4",
+          "tailwindClass": "primary-blue-dark",
+          "usage": "Darker variant for hover states and depth"
+        },
+        "primaryBlueGradient": {
+          "value": "linear-gradient(90deg, #0A3AFF 0%, #005DFF 100%)",
+          "tailwindClass": "bg-gradient-to-r from-primary-blue to-[#005DFF]",
+          "usage": "Hero sections, primary buttons, header backgrounds"
+        },
+        "deepNavy": {
+          "value": "#020B33",
+          "tailwindClass": "deep-navy",
+          "usage": "Footer backgrounds, dark sections"
+        },
+        "skyBlue": {
+          "value": "#E5EDFF",
+          "tailwindClass": "sky-blue",
+          "usage": "Light backgrounds for stats, tags, and subtle highlights"
+        }
+      },
+      "accents": {
+        "gold": {
+          "value": "#F9B234",
+          "tailwindClass": "gold",
+          "usage": "Ratings, premium indicators, hover states on navigation"
+        },
+        "green": {
+          "value": "#1BC47D",
+          "tailwindClass": "green",
+          "usage": "Success states, positive indicators"
+        },
+        "red": {
+          "value": "#FF4B4B",
+          "tailwindClass": "red",
+          "usage": "Error states, warnings, delete actions"
+        }
+      },
+      "surface": {
+        "white": {
+          "value": "#FFFFFF",
+          "tailwindClass": "white or card",
+          "usage": "Card backgrounds, page backgrounds"
+        },
+        "card": {
+          "value": "#FFFFFF",
+          "tailwindClass": "card",
+          "usage": "Card component backgrounds"
+        },
+        "grayLight": {
+          "value": "#F5F7FA",
+          "tailwindClass": "gray-light",
+          "usage": "Image placeholders, tertiary buttons, subtle backgrounds"
+        },
+        "grayBorder": {
+          "value": "rgba(0,0,0,0.08)",
+          "tailwindClass": "gray-border",
+          "usage": "Card borders, dividers"
+        }
+      },
+      "text": {
+        "heading": {
+          "value": "#0B0B0B",
+          "tailwindClass": "text-heading",
+          "usage": "All heading text (h1-h4)"
+        },
+        "body": {
+          "value": "#4A4A4A",
+          "tailwindClass": "text-body",
+          "usage": "Body text, descriptions"
+        },
+        "muted": {
+          "value": "#A5A5A5",
+          "tailwindClass": "text-muted",
+          "usage": "Subtitles, secondary information, placeholders"
+        },
+        "inverse": {
+          "value": "#FFFFFF",
+          "tailwindClass": "text-inverse",
+          "usage": "Text on dark backgrounds (hero, footer)"
+        }
+      }
+    },
+    
+    "typography": {
+      "fontFamilies": {
+        "primary": {
+          "value": "Poppins, Inter, -apple-system, sans-serif",
+          "tailwindClass": "font-primary",
+          "usage": "Default font family for all text"
+        },
+        "secondary": {
+          "value": "Inter, -apple-system, sans-serif",
+          "tailwindClass": "font-secondary",
+          "usage": "Alternative font (currently unused, reserved for future use)"
+        }
+      },
+      "scale": {
+        "h1": {
+          "size": "48px",
+          "lineHeight": "1.2",
+          "fontWeight": "700",
+          "tailwindClass": "text-h1",
+          "usage": "Main page titles, hero headlines"
+        },
+        "h2": {
+          "size": "36px",
+          "lineHeight": "1.25",
+          "fontWeight": "700",
+          "tailwindClass": "text-h2",
+          "usage": "Section headings"
+        },
+        "h3": {
+          "size": "28px",
+          "lineHeight": "1.3",
+          "fontWeight": "600",
+          "tailwindClass": "text-h3",
+          "usage": "Subsection headings, card prices"
+        },
+        "h4": {
+          "size": "20px",
+          "lineHeight": "1.35",
+          "fontWeight": "600",
+          "tailwindClass": "text-h4",
+          "usage": "Card titles, small section headings"
+        },
+        "bodyLarge": {
+          "size": "18px",
+          "lineHeight": "1.55",
+          "fontWeight": "400",
+          "tailwindClass": "text-body-large",
+          "usage": "Hero subtitles, emphasized body text"
+        },
+        "body": {
+          "size": "16px",
+          "lineHeight": "1.6",
+          "fontWeight": "400",
+          "tailwindClass": "text-body",
+          "usage": "Default body text, descriptions"
+        },
+        "small": {
+          "size": "14px",
+          "lineHeight": "1.4",
+          "fontWeight": "400",
+          "tailwindClass": "text-small",
+          "usage": "Card subtitles, metadata, captions"
+        },
+        "tag": {
+          "size": "12px",
+          "lineHeight": "1.3",
+          "fontWeight": "600",
+          "textTransform": "uppercase",
+          "tailwindClass": "text-tag",
+          "usage": "Tags, badges, labels"
+        }
+      }
+    },
+    
+    "spacing": {
+      "baseUnit": 4,
+      "scale": [0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 72, 96],
+      "sectionPadding": {
+        "desktop": "96px",
+        "tailwindClass": "py-section-desktop",
+        "tablet": "72px",
+        "tailwindClass": "py-section-tablet",
+        "mobile": "48px",
+        "tailwindClass": "py-section-mobile"
+      },
+      "containerMaxWidth": {
+        "value": "1250px",
+        "tailwindClass": "max-w-container"
+      }
+    },
+    
+    "borderRadius": {
+      "soft": {
+        "value": "10px",
+        "tailwindClass": "rounded-soft",
+        "usage": "Small cards, image containers, tertiary buttons"
+      },
+      "card": {
+        "value": "16px",
+        "tailwindClass": "rounded-card",
+        "usage": "Card components, stat boxes"
+      },
+      "large": {
+        "value": "24px",
+        "tailwindClass": "rounded-large",
+        "usage": "Hero images, large containers"
+      },
+      "pill": {
+        "value": "999px",
+        "tailwindClass": "rounded-pill",
+        "usage": "Buttons, tags, badges"
+      }
+    },
+    
+    "shadows": {
+      "softCard": {
+        "value": "0 10px 25px rgba(0,0,0,0.06)",
+        "tailwindClass": "shadow-soft-card",
+        "usage": "Standard card elevation"
+      },
+      "strongCard": {
+        "value": "0 18px 40px rgba(0,0,0,0.12)",
+        "tailwindClass": "shadow-strong-card",
+        "usage": "Testimonial cards, prominent cards"
+      },
+      "floatingButton": {
+        "value": "0 8px 20px rgba(0,0,0,0.16)",
+        "tailwindClass": "shadow-floating-button",
+        "usage": "Primary buttons"
+      }
+    },
+    
+    "transitions": {
+      "default": {
+        "duration": "200ms",
+        "tailwindClass": "transition-all duration-200",
+        "usage": "Standard hover effects, color changes"
+      },
+      "navbar": {
+        "duration": "300ms",
+        "tailwindClass": "transition-all duration-300",
+        "usage": "Navbar background changes on scroll"
+      }
+    }
+  },
+  
+  "components": {
+    "Button": {
+      "description": "Primary interactive element with three variants",
+      "variants": {
+        "primary": {
+          "background": "Gradient from primary-blue to #005DFF",
+          "tailwindClasses": "bg-gradient-to-r from-primary-blue to-[#005DFF]",
+          "textColor": "text-inverse (#FFFFFF)",
+          "padding": "px-8 py-4 (16px 32px)",
+          "borderRadius": "rounded-pill",
+          "shadow": "shadow-floating-button",
+          "hover": "shadow-lg opacity-90",
+          "baseClasses": "font-primary transition-all duration-200 cursor-pointer",
+          "usage": "Primary actions, CTAs, main buttons"
+        },
+        "secondary": {
+          "background": "white",
+          "tailwindClasses": "bg-white",
+          "border": "2px solid primary-blue",
+          "tailwindClasses": "border-2 border-primary-blue",
+          "textColor": "primary-blue",
+          "tailwindClasses": "text-primary-blue",
+          "padding": "px-7 py-[14px]",
+          "borderRadius": "rounded-pill",
+          "hover": "bg-primary-blue text-white",
+          "baseClasses": "font-primary transition-all duration-200 cursor-pointer",
+          "usage": "Secondary actions, alternative CTAs"
+        },
+        "tertiary": {
+          "background": "gray-light",
+          "tailwindClasses": "bg-gray-light",
+          "textColor": "text-body",
+          "tailwindClasses": "text-text-body",
+          "padding": "px-4 py-2",
+          "borderRadius": "rounded-soft",
+          "hover": "bg-gray-200",
+          "baseClasses": "font-primary transition-all duration-200 cursor-pointer",
+          "usage": "Tertiary actions, less prominent buttons"
+        }
+      },
+      "props": {
+        "variant": "primary | secondary | tertiary (default: primary)",
+        "children": "Button text content",
+        "className": "Additional Tailwind classes (optional)",
+        "...props": "All standard button HTML attributes"
+      }
+    },
+    
+    "CarCard": {
+      "description": "Card component for displaying vehicle information",
+      "structure": {
+        "container": {
+          "background": "card (white)",
+          "tailwindClasses": "bg-card",
+          "borderRadius": "rounded-card",
+          "shadow": "shadow-soft-card",
+          "padding": "p-5 (20px)",
+          "border": "1px solid gray-border",
+          "tailwindClasses": "border border-gray-border"
+        },
+        "image": {
+          "height": "140px",
+          "tailwindClasses": "h-[140px]",
+          "background": "gray-light",
+          "tailwindClasses": "bg-gray-light",
+          "borderRadius": "rounded-soft",
+          "objectFit": "contain",
+          "tailwindClasses": "object-contain",
+          "marginBottom": "mb-4",
+          "display": "flex items-center justify-center"
+        },
+        "content": {
+          "title": {
+            "typography": "text-h4",
+            "color": "text-heading",
+            "marginBottom": "mb-1"
+          },
+          "subtitle": {
+            "typography": "text-small",
+            "color": "text-muted",
+            "marginBottom": "mb-3"
+          },
+          "price": {
+            "typography": "text-h3",
+            "color": "primary-blue",
+            "tailwindClasses": "text-primary-blue",
+            "marginBottom": "mb-3"
+          },
+          "tags": {
+            "container": "flex flex-wrap gap-2 mb-3",
+            "tag": {
+              "background": "sky-blue",
+              "tailwindClasses": "bg-sky-blue",
+              "textColor": "primary-blue",
+              "tailwindClasses": "text-primary-blue",
+              "borderRadius": "rounded-pill",
+              "padding": "px-3 py-1",
+              "typography": "text-tag uppercase"
+            }
+          }
+        },
+        "footer": {
+          "container": "flex gap-2",
+          "buttons": "Two buttons side by side, flex-1 each"
+        }
+      },
+      "props": {
+        "title": "string (required) - Vehicle name",
+        "subtitle": "string (required) - Vehicle details",
+        "price": "string (required) - Formatted price",
+        "tags": "array of strings (optional) - Badge tags",
+        "imageUrl": "string (optional) - Image URL",
+        "onViewDetails": "function (optional) - Click handler",
+        "onCompare": "function (optional) - Click handler"
+      }
+    },
+    
+    "BrandGrid": {
+      "description": "Grid layout for displaying brand logos",
+      "structure": {
+        "container": {
+          "grid": "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6",
+          "gap": "gap-4"
+        },
+        "tile": {
+          "background": "card",
+          "tailwindClasses": "bg-card",
+          "borderRadius": "rounded-soft",
+          "shadow": "shadow-soft-card",
+          "padding": "p-4",
+          "hover": "shadow-strong-card transition-shadow",
+          "layout": "flex flex-col items-center justify-center"
+        },
+        "imageContainer": {
+          "height": "120px",
+          "tailwindClasses": "h-[120px]",
+          "width": "full",
+          "background": "gray-light",
+          "tailwindClasses": "bg-gray-light",
+          "borderRadius": "rounded-soft",
+          "marginBottom": "mb-3",
+          "display": "flex items-center justify-center"
+        },
+        "title": {
+          "typography": "text-h4",
+          "color": "text-heading",
+          "alignment": "text-center"
+        }
+      },
+      "props": {
+        "brands": "array of objects with { name: string, imageUrl?: string }"
+      }
+    },
+    
+    "StatsRow": {
+      "description": "Statistics display with highlighted numbers",
+      "structure": {
+        "container": {
+          "grid": "grid-cols-1 md:grid-cols-2 lg:grid-cols-4",
+          "gap": "gap-6"
+        },
+        "item": {
+          "background": "sky-blue",
+          "tailwindClasses": "bg-sky-blue",
+          "borderRadius": "rounded-card",
+          "padding": "p-8 (32px)",
+          "alignment": "text-center"
+        },
+        "number": {
+          "size": "32px",
+          "tailwindClasses": "text-[32px]",
+          "fontWeight": "bold",
+          "tailwindClasses": "font-bold",
+          "color": "primary-blue",
+          "tailwindClasses": "text-primary-blue",
+          "marginBottom": "mb-2"
+        },
+        "label": {
+          "typography": "text-body",
+          "color": "text-body"
+        }
+      },
+      "props": {
+        "stats": "array of objects with { number: string, label: string }"
+      }
+    },
+    
+    "TestimonialCard": {
+      "description": "Customer review card with rating and avatar",
+      "structure": {
+        "container": {
+          "background": "card",
+          "tailwindClasses": "bg-card",
+          "borderRadius": "rounded-card",
+          "shadow": "shadow-strong-card",
+          "padding": "p-6 (24px)",
+          "border": "1px solid rgba(0,0,0,0.05)",
+          "tailwindClasses": "border border-[rgba(0,0,0,0.05)]"
+        },
+        "rating": {
+          "container": "flex gap-1 mb-4",
+          "starSize": "w-5 h-5",
+          "activeColor": "gold",
+          "tailwindClasses": "text-gold",
+          "inactiveColor": "gray-300",
+          "tailwindClasses": "text-gray-300"
+        },
+        "text": {
+          "typography": "text-body",
+          "color": "text-body",
+          "marginBottom": "mb-6"
+        },
+        "author": {
+          "container": "flex items-center gap-3",
+          "avatar": {
+            "size": "52px",
+            "tailwindClasses": "w-[52px] h-[52px]",
+            "borderRadius": "rounded-full",
+            "background": "gray-light",
+            "tailwindClasses": "bg-gray-light",
+            "display": "flex items-center justify-center overflow-hidden"
+          },
+          "name": {
+            "typography": "text-h4",
+            "color": "text-heading"
+          }
+        }
+      },
+      "props": {
+        "name": "string (required) - Customer name",
+        "rating": "number (required) - Rating 1-5",
+        "text": "string (required) - Review text",
+        "avatarUrl": "string (optional) - Avatar image URL"
+      }
+    },
+    
+    "Navbar": {
+      "description": "Fixed navigation bar with scroll behavior",
+      "structure": {
+        "container": {
+          "position": "fixed top-0 left-0 right-0",
+          "zIndex": "z-50",
+          "height": "80px",
+          "transition": "transition-all duration-300"
+        },
+        "defaultState": {
+          "background": "Gradient from primary-blue to #005DFF",
+          "tailwindClasses": "bg-gradient-to-r from-primary-blue to-[#005DFF]"
+        },
+        "scrolledState": {
+          "background": "white",
+          "tailwindClasses": "bg-white",
+          "shadow": "shadow-md"
+        },
+        "innerContainer": {
+          "maxWidth": "max-w-container",
+          "margin": "mx-auto",
+          "height": "full",
+          "padding": "px-8",
+          "display": "flex items-center justify-between"
+        },
+        "logo": {
+          "typography": "text-h4",
+          "fontWeight": "bold",
+          "tailwindClasses": "font-bold",
+          "color": "text-inverse"
+        },
+        "navItems": {
+          "container": "hidden md:flex items-center gap-8",
+          "item": {
+            "typography": "text-body",
+            "fontWeight": "medium",
+            "tailwindClasses": "font-medium",
+            "transition": "transition-colors",
+            "defaultColor": "text-inverse",
+            "defaultHover": "hover:text-gold",
+            "scrolledColor": "text-heading",
+            "scrolledHover": "hover:text-primary-blue"
+          }
+        },
+        "menuButton": {
+          "typography": "text-body",
+          "fontWeight": "medium",
+          "tailwindClasses": "font-medium",
+          "transition": "transition-colors",
+          "colors": "Same as nav items"
+        }
+      },
+      "behavior": {
+        "scrollThreshold": "50px",
+        "onScroll": "Changes background from gradient to white when scrolled > 50px"
+      }
+    },
+    
+    "Hero": {
+      "description": "Large hero section with gradient background",
+      "structure": {
+        "container": {
+          "background": "Gradient from primary-blue to #005DFF",
+          "tailwindClasses": "bg-gradient-to-r from-primary-blue to-[#005DFF]",
+          "padding": "pt-32 pb-24 px-4 md:px-8"
+        },
+        "innerContainer": {
+          "maxWidth": "max-w-container",
+          "margin": "mx-auto"
+        },
+        "grid": {
+          "layout": "grid md:grid-cols-2",
+          "gap": "gap-12",
+          "alignment": "items-center"
+        },
+        "content": {
+          "maxWidth": "max-w-[600px]",
+          "title": {
+            "typography": "text-h1",
+            "color": "text-inverse",
+            "marginBottom": "mb-6"
+          },
+          "subtitle": {
+            "typography": "text-body-large",
+            "color": "text-inverse",
+            "opacity": "opacity-90",
+            "marginBottom": "mb-8"
+          },
+          "buttons": {
+            "container": "flex flex-wrap gap-4"
+          }
+        },
+        "image": {
+          "container": "relative",
+          "imageBox": {
+            "height": "400px",
+            "tailwindClasses": "h-[400px]",
+            "width": "full",
+            "background": "gray-light",
+            "tailwindClasses": "bg-gray-light",
+            "borderRadius": "rounded-large",
+            "display": "flex items-center justify-center",
+            "shadow": "0 24px 60px rgba(0,0,0,0.25)"
+          }
+        }
+      }
+    }
+  },
+  
+  "layout": {
+    "pageStructure": {
+      "container": "min-h-screen bg-white",
+      "sections": {
+        "spacing": "py-section-desktop",
+        "maxWidth": "max-w-container mx-auto",
+        "horizontalPadding": "px-4 md:px-8"
+      }
+    },
+    "grids": {
+      "carCards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+      "testimonials": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+      "brands": "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4",
+      "stats": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+    },
+    "sectionHeadings": {
+      "typography": "text-h2",
+      "color": "text-heading",
+      "marginBottom": "mb-8"
+    }
+  },
+  
+  "designPrinciples": [
+    {
+      "principle": "Premium Luxury Aesthetic",
+      "description": "Use premium gradients, glossy blues, and clean white surfaces to create a luxury feel. All components should feel elevated and sophisticated.",
+      "implementation": "Use gradient backgrounds for hero sections and primary buttons. Apply soft shadows to cards. Use gold accents sparingly for premium indicators."
+    },
+    {
+      "principle": "Elevated Cards",
+      "description": "Cards must appear elevated with soft shadows and clean rounded corners. Never use flat cards without elevation.",
+      "implementation": "Always use shadow-soft-card or shadow-strong-card. Use rounded-card (16px) for standard cards, rounded-soft (10px) for smaller elements."
+    },
+    {
+      "principle": "Spacious Typography",
+      "description": "Typography must be clean, modern, and spacious. Avoid dense content. Use appropriate line heights and generous spacing.",
+      "implementation": "Use defined typography scale (text-h1 through text-tag). Maintain line-height ratios. Use section padding (py-section-desktop) between major sections."
+    },
+    {
+      "principle": "High-Quality Visuals",
+      "description": "Icons and images should be high-resolution with reflections or subtle shadows. Use proper object-fit and aspect ratios.",
+      "implementation": "Use object-contain for product images. Apply shadows to hero images. Use gray-light backgrounds for image placeholders."
+    },
+    {
+      "principle": "Strong Whitespace",
+      "description": "Sections are clearly separated with strong whitespace (80-100px). Never cram content together.",
+      "implementation": "Use py-section-desktop (96px) for section spacing. Use gap-6 for card grids, gap-4 for smaller grids."
+    },
+    {
+      "principle": "Luxurious Buttons",
+      "description": "Buttons must have a luxurious, premium feel: rounded, gradient, glowing. Primary buttons use gradients and shadows.",
+      "implementation": "Primary buttons use bg-gradient-to-r from-primary-blue to-[#005DFF] with shadow-floating-button. Always use rounded-pill for buttons."
+    },
+    {
+      "principle": "Gold as Premium Indicator",
+      "description": "Use gold (#F9B234) as a highlight color to indicate premium value. Use sparingly for maximum impact.",
+      "implementation": "Use gold for star ratings, hover states on navigation (when navbar is transparent), and premium badges."
+    },
+    {
+      "principle": "Cinematic Hero Areas",
+      "description": "Hero area should feel cinematic: large car, centered, soft shadows, balanced spacing.",
+      "implementation": "Use gradient backgrounds, large images (400px height), strong shadows (0 24px 60px rgba(0,0,0,0.25)), and generous padding."
+    },
+    {
+      "principle": "Responsive Design",
+      "description": "All components must be fully responsive. Use mobile-first approach with appropriate breakpoints.",
+      "implementation": "Use Tailwind responsive prefixes (md:, lg:, xl:). Grid layouts adapt: 1 column mobile, 2-3 tablet, 3-4 desktop. Section padding adapts: 48px mobile, 72px tablet, 96px desktop."
+    },
+    {
+      "principle": "Consistent Color Usage",
+      "description": "Colors have specific purposes. Don't mix usage. Primary blue for primary actions, gold for premium, etc.",
+      "implementation": "Follow the color usage guidelines in designTokens.colors. Never use primary-blue for backgrounds (except gradients). Use text-heading for all headings, text-body for body text."
+    }
+  ],
+  
+  "usageGuidelines": {
+    "whenCreatingNewComponents": [
+      "1. Always use design tokens from designTokens section - never hardcode colors, spacing, or typography",
+      "2. Follow the component patterns established in the components section",
+      "3. Use Tailwind classes that match the design tokens (e.g., bg-primary-blue, not #0A3AFF)",
+      "4. Apply appropriate shadows (soft-card for standard cards, strong-card for prominent cards)",
+      "5. Use section spacing (py-section-desktop) between major sections",
+      "6. Ensure responsive design with mobile-first approach",
+      "7. Follow typography scale - use text-h1 through text-tag, never custom font sizes",
+      "8. Use rounded-card for cards, rounded-pill for buttons and tags, rounded-soft for small elements",
+      "9. Apply transitions for interactive elements (transition-all duration-200)",
+      "10. Maintain consistent padding and spacing using the spacing scale"
+    ],
+    "whenStylingNewPages": [
+      "1. Use max-w-container mx-auto for main content containers",
+      "2. Apply px-4 md:px-8 for horizontal padding",
+      "3. Use py-section-desktop for vertical section spacing",
+      "4. Follow the grid patterns defined in layout.grids",
+      "5. Use sectionHeadings pattern for all section titles",
+      "6. Ensure proper spacing between sections (never less than 48px on mobile)"
+    ],
+    "colorSelection": {
+      "primaryActions": "Use primary-blue or primary-blue gradient",
+      "secondaryActions": "Use white with primary-blue border",
+      "tertiaryActions": "Use gray-light",
+      "premiumIndicators": "Use gold",
+      "successStates": "Use green",
+      "errorStates": "Use red",
+      "backgrounds": "Use white for cards, gray-light for placeholders, sky-blue for stats",
+      "text": "Use text-heading for headings, text-body for body, text-muted for secondary info"
+    },
+    "typographySelection": {
+      "pageTitles": "text-h1",
+      "sectionHeadings": "text-h2",
+      "subsectionHeadings": "text-h3",
+      "cardTitles": "text-h4",
+      "heroSubtitles": "text-body-large",
+      "bodyText": "text-body",
+      "metadata": "text-small",
+      "tags": "text-tag"
+    }
+  },
+  
+  "technicalSpecifications": {
+    "framework": "React 18",
+    "styling": "Tailwind CSS v3",
+    "buildTool": "Vite",
+    "fontLoading": "Google Fonts (Poppins, Inter)",
+    "responsiveBreakpoints": {
+      "mobile": "default (< 768px)",
+      "tablet": "md: (>= 768px)",
+      "desktop": "lg: (>= 1024px)",
+      "largeDesktop": "xl: (>= 1280px)"
+    },
+    "zIndexLayers": {
+      "navbar": "z-50",
+      "modals": "z-40 (if needed)",
+      "dropdowns": "z-30 (if needed)",
+      "base": "z-0"
+    }
+  },
+  
+  "examples": {
+    "creatingANewCard": {
+      "description": "Example of creating a new card component following the design system",
+      "structure": {
+        "container": "bg-card rounded-card shadow-soft-card p-5 border border-gray-border",
+        "content": "Use appropriate typography scale and spacing",
+        "actions": "Use Button component with appropriate variant"
+      }
+    },
+    "creatingANewSection": {
+      "description": "Example of creating a new page section",
+      "structure": {
+        "section": "<section className=\"py-section-desktop\">",
+        "container": "<div className=\"max-w-container mx-auto px-4 md:px-8\">",
+        "heading": "<h2 className=\"text-h2 text-text-heading mb-8\">Section Title</h2>",
+        "content": "Grid or flex layout with appropriate gap"
+      }
+    }
+  }
+}
+

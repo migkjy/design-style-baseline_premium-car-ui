@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-primary text-body text-text-body;
+  }
+  
+  h1 {
+    @apply text-h1 text-text-heading font-bold;
+  }
+  
+  h2 {
+    @apply text-h2 text-text-heading font-bold;
+  }
+  
+  h3 {
+    @apply text-h3 text-text-heading font-semibold;
+  }
+  
+  h4 {
+    @apply text-h4 text-text-heading font-semibold;
+  }
+}
+
+@layer utilities {
+  .text-h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+  
+  .text-h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    font-weight: 700;
+  }
+  
+  .text-h3 {
+    font-size: 28px;
+    line-height: 1.3;
+    font-weight: 600;
+  }
+  
+  .text-h4 {
+    font-size: 20px;
+    line-height: 1.35;
+    font-weight: 600;
+  }
+  
+  .text-body-large {
+    font-size: 18px;
+    line-height: 1.55;
+    font-weight: 400;
+  }
+  
+  .text-body {
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+  
+  .text-small {
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 400;
+  }
+  
+  .text-tag {
+    font-size: 12px;
+    line-height: 1.3;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+}
+

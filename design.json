@@ -1,0 +1,226 @@
+{
+    "name": "LuxuryCarUI Design System",
+    "version": "1.0.0",
+    "description": "Design system extracted from the provided luxury car marketplace UI. Clean, premium, glossy style with deep blues, gradients, sleek cards, and structured typography.",
+  
+    "foundations": {
+      "grid": {
+        "baseUnit": 4,
+        "spacingScale": [0,4,8,12,16,20,24,32,40,48,56,72,96],
+        "columns": 12,
+        "maxWidth": 1250,
+        "sectionPadding": {
+          "desktop": 96,
+          "tablet": 72,
+          "mobile": 48
+        }
+      },
+  
+      "colors": {
+        "description": "Premium gradient-heavy palette with strong blues, deep shadows, gold accents, and clean white surfaces.",
+        "brand": {
+          "primaryBlue": "#0A3AFF",
+          "primaryBlueDark": "#082FC4",
+          "primaryBlueGradient": "linear-gradient(90deg, #0A3AFF 0%, #005DFF 100%)",
+          "deepNavy": "#020B33",
+          "skyBlue": "#E5EDFF"
+        },
+        "accents": {
+          "gold": "#F9B234",
+          "green": "#1BC47D",
+          "red": "#FF4B4B"
+        },
+        "surface": {
+          "white": "#FFFFFF",
+          "card": "#FFFFFF",
+          "grayLight": "#F5F7FA",
+          "grayBorder": "rgba(0,0,0,0.08)"
+        },
+        "text": {
+          "heading": "#0B0B0B",
+          "body": "#4A4A4A",
+          "muted": "#A5A5A5",
+          "inverse": "#FFFFFF"
+        }
+      },
+  
+      "typography": {
+        "fontFamilies": {
+          "primary": "\"Poppins\", 'Inter', -apple-system, sans-serif",
+          "secondary": "\"Inter\", -apple-system, sans-serif"
+        },
+  
+        "scale": {
+          "h1": { "size": 48, "weight": 700, "lineHeight": 1.2 },
+          "h2": { "size": 36, "weight": 700, "lineHeight": 1.25 },
+          "h3": { "size": 28, "weight": 600, "lineHeight": 1.3 },
+          "h4": { "size": 20, "weight": 600, "lineHeight": 1.35 },
+          "bodyLarge": { "size": 18, "weight": 400, "lineHeight": 1.55 },
+          "body": { "size": 16, "weight": 400, "lineHeight": 1.6 },
+          "small": { "size": 14, "weight": 400, "lineHeight": 1.4 },
+          "tag": { "size": 12, "weight": 600, "lineHeight": 1.3, "transform": "uppercase" }
+        }
+      },
+  
+      "radii": {
+        "soft": 10,
+        "card": 16,
+        "large": 24,
+        "pill": 999
+      },
+  
+      "shadows": {
+        "softCard": "0 10px 25px rgba(0,0,0,0.06)",
+        "strongCard": "0 18px 40px rgba(0,0,0,0.12)",
+        "floatingButton": "0 8px 20px rgba(0,0,0,0.16)"
+      }
+    },
+  
+    "layout": {
+      "header": {
+        "height": 80,
+        "background": "linear-gradient(90deg, #0A3AFF 0%, #005DFF 100%)",
+        "textColor": "#FFFFFF"
+      },
+      "hero": {
+        "description": "Large luxury hero section with bold headline, large vehicle image, and vertical spec indicators on the left.",
+        "titleMaxWidth": 600,
+        "imageShadow": "0 24px 60px rgba(0,0,0,0.25)"
+      },
+      "section": {
+        "spacing": {
+          "top": 96,
+          "bottom": 96
+        }
+      }
+    },
+  
+    "components": {
+      "navbar": {
+        "style": {
+          "background": "transparent over hero; solid white after scroll",
+          "linkColor": "#FFFFFF",
+          "linkHoverColor": "#F9B234",
+          "padding": "0 32px"
+        }
+      },
+  
+      "heroUnit": {
+        "titleStyle": "h1",
+        "subtitleStyle": "bodyLarge",
+        "backgroundStyle": "primaryBlueGradient",
+        "cta": {
+          "primary": "button.primary",
+          "secondary": "button.secondary"
+        }
+      },
+  
+      "button": {
+        "primary": {
+          "background": "#0A3AFF",
+          "gradient": "linear-gradient(90deg, #0A3AFF 0%, #005DFF 100%)",
+          "textColor": "#FFFFFF",
+          "padding": "16px 32px",
+          "radius": 50,
+          "shadow": "floatingButton"
+        },
+        "secondary": {
+          "background": "#FFFFFF",
+          "border": "2px solid #0A3AFF",
+          "textColor": "#0A3AFF",
+          "padding": "14px 28px",
+          "radius": 50
+        },
+        "tertiary": {
+          "background": "#F5F7FA",
+          "textColor": "#4A4A4A",
+          "radius": 12
+        }
+      },
+  
+      "carCard": {
+        "container": {
+          "background": "#FFFFFF",
+          "radius": 16,
+          "shadow": "softCard",
+          "padding": 20,
+          "border": "1px solid rgba(0,0,0,0.06)"
+        },
+        "image": {
+          "height": 140,
+          "objectFit": "contain",
+          "background": "#F5F7FA",
+          "radius": 12
+        },
+        "content": {
+          "title": { "style": "h4" },
+          "subtitle": { "style": "small", "color": "#A5A5A5" },
+          "price": { "style": "h3", "color": "#0A3AFF" },
+          "tags": {
+            "pill": {
+              "background": "#E5EDFF",
+              "textColor": "#0A3AFF",
+              "radius": 50,
+              "padding": "4px 12px"
+            }
+          }
+        },
+        "footer": {
+          "actions": ["View Details", "Compare"]
+        }
+      },
+  
+      "brandGrid": {
+        "description": "Top car brands grid with square tiles.",
+        "tile": {
+          "background": "#FFFFFF",
+          "radius": 12,
+          "shadow": "softCard",
+          "imageHeight": 120,
+          "padding": 16,
+          "titleStyle": "h4"
+        }
+      },
+  
+      "statsRow": {
+        "description": "Highlight numbers with soft blue backgrounds.",
+        "item": {
+          "background": "#E5EDFF",
+          "radius": 16,
+          "padding": "32px 24px",
+          "numberStyle": {
+            "size": 32,
+            "weight": 700,
+            "color": "#0A3AFF"
+          },
+          "labelStyle": "body"
+        }
+      },
+  
+      "testimonialCard": {
+        "container": {
+          "background": "#FFFFFF",
+          "radius": 16,
+          "shadow": "strongCard",
+          "padding": 24,
+          "border": "1px solid rgba(0,0,0,0.05)"
+        },
+        "avatarSize": 52,
+        "nameStyle": "h4",
+        "ratingColor": "#F9B234",
+        "textStyle": "body"
+      }
+    },
+  
+    "principles": [
+      "Use premium gradients and glossy blues to create a luxury feel.",
+      "Cards must appear elevated with soft shadows and clean rounded corners.",
+      "Typography must be clean, modern and spacious — avoid dense content.",
+      "Icons and images should be high-resolution with reflections or subtle shadows.",
+      "Sections are clearly separated with strong whitespace (80–100px).",
+      "Buttons must have a luxurious, premium feel: rounded, gradient, glowing.",
+      "Use gold as a highlight color to indicate premium value.",
+      "Hero area should feel cinematic: large car, centered, soft shadows, balanced spacing."
+    ]
+  }
+  
